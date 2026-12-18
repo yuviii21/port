@@ -15,12 +15,12 @@ let lastFocused;
 const sections = {
   work: {
     label: 'Selected Projects',
-    intro: 'Full-stack and AI-integrated applications built from idea through deployment.',
+    intro: 'Recent work across multimodal interfaces, private AI tools, and retrieval-augmented applications.',
     items: [
-      'LMS: Node.js, Express.js, PostgreSQL, JWT authentication, Vercel, and a Hugging Face Llama 3.2 AI tutor.',
-      'PlugEase: a React Native EV-charging application with Node.js, Express.js, MongoDB, REST APIs, and Azure deployment.',
-      'Gesture Voice Board: browser-based hand-gesture and voice controls using MediaPipe Hands, Canvas API, and Web Speech API.',
-      'one8 Commune: a Django and Python food-delivery application with an ORM-based data model and Razorpay payments.'
+      'Gesture Voice Board | Multimodal Interaction System (January 2026): A touchless web app for drawing, notes, and controls with MediaPipe Hands, Canvas API air drawing, and Web Speech voice commands.',
+      'Resume Genie | AI Resume Analysis & Career Toolkit (October 2026): A private Streamlit toolkit that audits resumes, compares them with job descriptions, generates cover letters, and provides career coaching with LangChain, Ollama, and Llama 3.2.',
+      'Claim Tracker | AI-Powered Insurance Claims Processing (November 2026): A Flask RAG app that extracts medical-bill details and validates health-insurance claims against policy terms, returning a clear verdict and summary.',
+      'Chat Scholar | Document Q&A & Essay Evaluation Platform (November 2026): A Flask platform for grounded academic PDF Q&A and rubric-based essay feedback, using PyPDF2, LangChain chunking, retrieval, and Google Gemini.'
     ]
   },
   about: {
@@ -40,8 +40,16 @@ const sections = {
   },
   skills: {
     label: 'Technical Skills',
-    intro: 'A focused toolkit for backend services, AI features, and full-stack applications.',
-    items: ['Python, JavaScript (ES6+), C, SQL, HTML5, CSS3, Tailwind CSS, and React Native.', 'Django, Node.js, Express.js, REST APIs, JWT, bcrypt, Firebase, MySQL, MongoDB, PostgreSQL, Docker, CI/CD, and Vercel.', 'Hugging Face Inference API with Llama 3.2, Claude API, RAG pipelines, prompt engineering, OpenCV, and MediaPipe.']
+    intro: 'A practical toolkit for data work, full-stack applications, and generative AI solutions.',
+    items: [
+      'Programming Languages: Python, C, JavaScript, SQL.',
+      'Python Libraries: Pandas, NumPy, Matplotlib, Seaborn, Plotly, Streamlit.',
+      'Web Technologies: HTML5, CSS3, Flask, FastAPI, React.js.',
+      'Databases: MySQL, MongoDB, Pinecone.',
+      'Generative AI & ML: NLP, LLMs, Hugging Face, Transformers, RAG, prompt engineering, Ollama, and LLM fine-tuning.',
+      'Cloud & DevOps: Vercel, Docker.',
+      'Other Technologies: Git, GitHub, OOPs.'
+    ]
   },
   contact: {
     label: 'Let’s Connect',
