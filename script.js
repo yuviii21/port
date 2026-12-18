@@ -30,8 +30,13 @@ const sections = {
   },
   experience: {
     label: 'Experience',
-    intro: 'Python Full Stack Intern at KodNest Technologies Pvt. Ltd., Bengaluru - January to May 2026.',
-    items: ['Developed backend application logic using Python, object-oriented programming, data handling, and modular code structure.', 'Created database structures and queries with MySQL and MongoDB.', 'Built HTML, CSS, and JavaScript interfaces connected to backend applications, using Git and code-review practices.']
+    intro: 'KodNest Technologies Pvt. Ltd. | Python Full Stack Intern | Bengaluru, Karnataka | January 2026 - July 2026.',
+    items: [
+      'Built around four AI applications using Hugging Face models and APIs, integrating LLM responses into working Python applications.',
+      'Applied prompt engineering and developed knowledge of agentic AI and core generative AI concepts.',
+      'Developed Python backend logic using object-oriented, modular design and connected it to HTML5, CSS3, and JavaScript web pages.',
+      'Managed MySQL data with queries for storage and retrieval, while following Git version-control and code-review practices.'
+    ]
   },
   education: {
     label: 'Education',
