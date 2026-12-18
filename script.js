@@ -41,7 +41,7 @@ const sections = {
   education: {
     label: 'Education',
     intro: 'Bachelor of Engineering in Computer Science and Engineering, Sai Vidya Institute of Technology, Bengaluru.',
-    items: ['CGPA: 8.21/10.0, August 2022 to May 2026.', 'Relevant coursework: data structures and algorithms, object-oriented programming, databases, computer networks, operating systems, machine learning, and software engineering.']
+    items: ['CGPA: 8.21/10.0, August 2022 to May 2026.', 'Relevant coursework: data structures and algorithms, object-oriented programming, databases, computer networks, operating systems, machine learning, and software engineering.', 'Kendriya Vidyalaya Rail Wheel Factory, Bengaluru, India — Class 10: 72% | Class 12: 76%.']
   },
   skills: {
     label: 'Technical Skills',
